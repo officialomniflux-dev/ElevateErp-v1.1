@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "schoolId": "TCNdcXcMQ1S12q581lxF1CF2uwC3",
+    "exportedAt": "2026-07-27T18:24:55.502Z",
+    "exportedBy": "ayushhelix95@gmail.com",
+    "systemVersion": "v2.4.1-stable"
+  },
+  "settings": {
+    "general": {
+      "institutionType": "Co-Educational",
+      "email": "ayushhelix95@gmail.com",
+      "displayName": "Xiaomi high Schooll",
+      "website": "",
+      "trustName": "",
+      "principalName": "",
+      "city": "Onboarding City",
+      "address": "China Japan",
+      "phone": "8809811850",
+      "establishmentYear": "",
+      "boardAffiliation": "CBSE",
+      "pincode": "803202",
+      "state": "Onboarding State",
+      "legalName": "Xiaomi high School",
+      "affiliationCode": ""
+    },
+    "academic": {},
+    "appearance": {
+      "accentColor": "#E11D48",
+      "primaryColor": "#4F46E5",
+      "themeMode": "Light",
+      "logoUrl": "https://res.cloudinary.com/dael4av2g/image/upload/f_auto,q_auto/v1784573408/elevate_erp/swwlag2d5jjjgx4m82gd.png",
+      "feeReceiptTemplate": "Modern Minimal (Default)",
+      "secondaryColor": "#312E81",
+      "transparentLogoUrl": "",
+      "sidebarDensity": "Comfortable",
+      "tcTemplate": "Standard Government Format"
+    },
+    "dataManagement": {},
+    "localization": {
+      "numberFormat": "Indian (Lakh/Crore)",
+      "currency": "₹ INR (Indian Rupee)",
+      "interfaceLanguage": "Hindi",
+      "timezone": "Asia/Kolkata (IST)",
+      "dateFormat": "DD MMM YYYY (e.g. 15 Aug 2026)"
+    }
+  },
+  "storageMetrics": {
+    "docBytes": 0,
+    "dbBytes": 0,
+    "totalUsedGB": "0.000"
+  }
+}
